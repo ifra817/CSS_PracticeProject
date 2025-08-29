@@ -78,7 +78,7 @@ nav a[aria-current="page"]{
 .text_block h3{
     color:rgb(10, 40, 92);
     font-size: 1.6rem;
-    font: weight 50px;
+    font-weight:600;
 }
 .text_block h4{
     color: rgb(5, 18, 40);
@@ -89,7 +89,7 @@ nav a[aria-current="page"]{
     font-size: 1.2rem;
 }
 .about_img{
-    align-content: right;
+    float: right;
     max-width: 30%;
     padding: 10px 10px; 
     margin: 30px;
